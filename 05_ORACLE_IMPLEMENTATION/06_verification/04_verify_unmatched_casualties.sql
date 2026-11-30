@@ -1,0 +1,9 @@
+-- Check casualty IDs without matching collisions
+SELECT COUNT(*) AS UNMATCHED_CASUALTIES
+FROM CASUALTY_STG c
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM COLLISION col
+    WHERE REGEXP_REPLACE(REPLACE(TRIM(col.COLLISION_INDEX), ',', ''), '\.00$', '') =
+          REGEXP_REPLACE(REPLACE(TRIM(c.COLLISION_INDEX), ',', ''), '\.00$', '')
+);

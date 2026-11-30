@@ -1,0 +1,81 @@
+
+SQL*Loader: Release 19.0.0.0.0 - Production on Tue Dec 1 01:18:48 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+Control File:   D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\05_ORACLE_IMPLEMENTATION\03_data_import\load_vehicle_2025.ctl
+Data File:      D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\02_DATA\vehicles_2025.csv
+  Bad File:     D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\05_ORACLE_IMPLEMENTATION\03_data_import\vehicle_2025_retry.bad
+  Discard File:  none specified
+ 
+ (Allow all discards)
+
+Number to load: ALL
+Number to skip: 1
+Errors allowed: 200000
+Bind array:     250 rows, maximum of 1048576 bytes
+Continuation:    none specified
+Path used:      Conventional
+
+Table VEHICLE_STG, loaded from every logical record.
+Insert option in effect for this table: APPEND
+TRAILING NULLCOLS option in effect
+
+   Column Name                  Position   Len  Term Encl Datatype
+------------------------------ ---------- ----- ---- ---- ---------------------
+COLLISION_INDEX                     FIRST     *   ,  O(") CHARACTER            
+COLLISION_YEAR                       NEXT     *   ,  O(") CHARACTER            
+COLLISION_REF_NO                     NEXT     *   ,  O(") CHARACTER            
+VEHICLE_REFERENCE                    NEXT     *   ,  O(") CHARACTER            
+VEHICLE_TYPE                         NEXT     *   ,  O(") CHARACTER            
+TOWING_AND_ARTICULATION              NEXT     *   ,  O(") CHARACTER            
+VEHICLE_MANOEUVRE_HISTORIC           NEXT     *   ,  O(") CHARACTER            
+VEHICLE_MANOEUVRE                    NEXT     *   ,  O(") CHARACTER            
+VEHICLE_DIRECTION_FROM               NEXT     *   ,  O(") CHARACTER            
+VEHICLE_DIRECTION_TO                 NEXT     *   ,  O(") CHARACTER            
+VEHICLE_LOCATION_RESTRICTED_LANE_HISTORIC       NEXT     *   ,  O(") CHARACTER            
+VEHICLE_LOCATION_RESTRICTED_LANE       NEXT     *   ,  O(") CHARACTER            
+JUNCTION_LOCATION                    NEXT     *   ,  O(") CHARACTER            
+SKIDDING_AND_OVERTURNING             NEXT     *   ,  O(") CHARACTER            
+HIT_OBJECT_IN_CARRIAGEWAY            NEXT     *   ,  O(") CHARACTER            
+VEHICLE_LEAVING_CARRIAGEWAY          NEXT     *   ,  O(") CHARACTER            
+HIT_OBJECT_OFF_CARRIAGEWAY           NEXT     *   ,  O(") CHARACTER            
+FIRST_POINT_OF_IMPACT                NEXT     *   ,  O(") CHARACTER            
+VEHICLE_LEFT_HAND_DRIVE              NEXT     *   ,  O(") CHARACTER            
+JOURNEY_PURPOSE_OF_DRIVER_HISTORIC       NEXT     *   ,  O(") CHARACTER            
+JOURNEY_PURPOSE_OF_DRIVER            NEXT     *   ,  O(") CHARACTER            
+SEX_OF_DRIVER                        NEXT     *   ,  O(") CHARACTER            
+AGE_OF_DRIVER                        NEXT     *   ,  O(") CHARACTER            
+AGE_BAND_OF_DRIVER                   NEXT     *   ,  O(") CHARACTER            
+ENGINE_CAPACITY_CC                   NEXT     *   ,  O(") CHARACTER            
+PROPULSION_CODE                      NEXT     *   ,  O(") CHARACTER            
+AGE_OF_VEHICLE                       NEXT     *   ,  O(") CHARACTER            
+GENERIC_MAKE_MODEL                   NEXT     *   ,  O(") CHARACTER            
+DRIVER_IMD_DECILE                    NEXT     *   ,  O(") CHARACTER            
+LSOA_OF_DRIVER                       NEXT     *   ,  O(") CHARACTER            
+ESCOOTER_FLAG                        NEXT     *   ,  O(") CHARACTER            
+DRIVER_DISTANCE_BANDING              NEXT     *   ,  O(") CHARACTER            
+
+value used for ROWS parameter changed from 250 to 127
+
+Table VEHICLE_STG:
+  183948 Rows successfully loaded.
+  0 Rows not loaded due to data errors.
+  0 Rows not loaded because all WHEN clauses were failed.
+  0 Rows not loaded because all fields were null.
+
+
+Space allocated for bind array:                1048512 bytes(127 rows)
+Read   buffer bytes: 1048576
+
+Total logical records skipped:          1
+Total logical records read:        183948
+Total logical records rejected:         0
+Total logical records discarded:        0
+
+Run began on Tue Dec 01 01:18:48 2026
+Run ended on Tue Dec 01 01:18:56 2026
+
+Elapsed time was:     00:00:08.49
+CPU time was:         00:00:02.53

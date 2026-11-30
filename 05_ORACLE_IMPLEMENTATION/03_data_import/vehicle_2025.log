@@ -1,0 +1,3086 @@
+
+SQL*Loader: Release 19.0.0.0.0 - Production on Tue Dec 1 01:08:06 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+Control File:   D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\05_ORACLE_IMPLEMENTATION\03_data_import\load_vehicle_2025.ctl
+Data File:      D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\02_DATA\vehicles_2025.csv
+  Bad File:     D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\05_ORACLE_IMPLEMENTATION\03_data_import\vehicle_2025.bad
+  Discard File:  none specified
+ 
+ (Allow all discards)
+
+Number to load: ALL
+Number to skip: 1
+Errors allowed: 1000
+Bind array:     250 rows, maximum of 1048576 bytes
+Continuation:    none specified
+Path used:      Conventional
+
+Table VEHICLE_STG, loaded from every logical record.
+Insert option in effect for this table: APPEND
+TRAILING NULLCOLS option in effect
+
+   Column Name                  Position   Len  Term Encl Datatype
+------------------------------ ---------- ----- ---- ---- ---------------------
+COLLISION_INDEX                     FIRST     *   ,  O(") CHARACTER            
+COLLISION_YEAR                       NEXT     *   ,  O(") CHARACTER            
+COLLISION_REF_NO                     NEXT     *   ,  O(") CHARACTER            
+VEHICLE_REFERENCE                    NEXT     *   ,  O(") CHARACTER            
+VEHICLE_TYPE                         NEXT     *   ,  O(") CHARACTER            
+TOWING_AND_ARTICULATION              NEXT     *   ,  O(") CHARACTER            
+VEHICLE_MANOEUVRE_HISTORIC           NEXT     *   ,  O(") CHARACTER            
+VEHICLE_MANOEUVRE                    NEXT     *   ,  O(") CHARACTER            
+VEHICLE_DIRECTION_FROM               NEXT     *   ,  O(") CHARACTER            
+VEHICLE_DIRECTION_TO                 NEXT     *   ,  O(") CHARACTER            
+VEHICLE_LOCATION_RESTRICTED_LANE_HISTORIC       NEXT     *   ,  O(") CHARACTER            
+VEHICLE_LOCATION_RESTRICTED_LANE       NEXT     *   ,  O(") CHARACTER            
+JUNCTION_LOCATION                    NEXT     *   ,  O(") CHARACTER            
+SKIDDING_AND_OVERTURNING             NEXT     *   ,  O(") CHARACTER            
+HIT_OBJECT_IN_CARRIAGEWAY            NEXT     *   ,  O(") CHARACTER            
+VEHICLE_LEAVING_CARRIAGEWAY          NEXT     *   ,  O(") CHARACTER            
+HIT_OBJECT_OFF_CARRIAGEWAY           NEXT     *   ,  O(") CHARACTER            
+FIRST_POINT_OF_IMPACT                NEXT     *   ,  O(") CHARACTER            
+VEHICLE_LEFT_HAND_DRIVE              NEXT     *   ,  O(") CHARACTER            
+JOURNEY_PURPOSE_OF_DRIVER_HISTORIC       NEXT     *   ,  O(") CHARACTER            
+JOURNEY_PURPOSE_OF_DRIVER            NEXT     *   ,  O(") CHARACTER            
+SEX_OF_DRIVER                        NEXT     *   ,  O(") CHARACTER            
+AGE_OF_DRIVER                        NEXT     *   ,  O(") CHARACTER            
+AGE_BAND_OF_DRIVER                   NEXT     *   ,  O(") CHARACTER            
+ENGINE_CAPACITY_CC                   NEXT     *   ,  O(") CHARACTER            
+PROPULSION_CODE                      NEXT     *   ,  O(") CHARACTER            
+AGE_OF_VEHICLE                       NEXT     *   ,  O(") CHARACTER            
+GENERIC_MAKE_MODEL                   NEXT     *   ,  O(") CHARACTER            
+DRIVER_IMD_DECILE                    NEXT     *   ,  O(") CHARACTER            
+LSOA_OF_DRIVER                       NEXT     *   ,  O(") CHARACTER            
+ESCOOTER_FLAG                        NEXT     *   ,  O(") CHARACTER            
+DRIVER_DISTANCE_BANDING              NEXT     *   ,  O(") CHARACTER            
+
+value used for ROWS parameter changed from 250 to 127
+Record 70: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 93: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 124: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 165: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 176: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 200: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 234: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 247: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 263: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 278: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 283: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 411: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 442: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 456: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 457: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 459: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 555: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 560: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 575: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 625: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 657: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 672: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 677: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 678: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 694: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 763: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 770: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 796: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 932: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 938: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 981: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1008: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1068: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1141: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1164: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1192: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1222: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1302: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1407: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1419: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1425: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1500: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1537: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1563: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1664: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1788: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1879: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1929: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1982: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1989: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 1997: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2060: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2127: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2242: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2243: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2265: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2283: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2299: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2303: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2387: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2477: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2490: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2508: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2510: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2669: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2842: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2856: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2857: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2864: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2896: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2918: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2920: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 2975: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3031: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3101: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3106: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3121: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3168: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3204: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3224: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3254: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3284: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3326: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3367: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3388: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3418: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3442: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3501: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3526: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3530: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3579: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3597: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3640: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3672: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3695: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3741: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3803: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3807: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3840: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3849: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3883: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 3889: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4017: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4025: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4069: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4145: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4162: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4212: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4331: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4348: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4409: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4475: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4495: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4539: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4588: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4604: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4640: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4648: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4721: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4768: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4861: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4879: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4893: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 4978: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5009: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5027: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5074: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5080: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5197: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5242: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5282: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5293: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5377: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5397: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5471: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5491: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5562: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5584: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5614: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5655: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5667: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5670: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5685: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5709: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5721: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5738: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5789: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5822: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5829: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5857: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5860: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5880: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5885: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5887: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5942: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5966: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 5994: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6088: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6103: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6153: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6169: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6247: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6268: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6300: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6386: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6509: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6568: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6582: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6590: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6604: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6612: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6627: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6641: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6648: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6669: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6675: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6683: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6684: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6713: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6720: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6728: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6886: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6921: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 6980: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7049: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7062: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7128: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7135: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7378: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7394: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7449: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7457: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7486: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7516: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7550: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7553: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7574: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7584: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7641: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7657: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7700: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7755: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7841: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7879: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7919: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7927: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 7950: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8024: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8196: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8198: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8219: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8379: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8409: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8424: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8429: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8499: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8507: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8555: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8601: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8625: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8636: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8670: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8714: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8773: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8797: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8816: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8864: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8891: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 8945: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9055: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9069: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9071: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9098: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9156: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9282: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9290: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9297: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9323: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9357: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9454: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9514: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9652: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9914: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9960: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9977: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 9997: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10004: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10014: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10063: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10131: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10239: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10282: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10311: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10334: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10419: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10472: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10490: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10521: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10524: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10531: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10540: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10553: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10605: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10628: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10639: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10661: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10684: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10791: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10828: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10841: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 10974: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11081: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11157: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11190: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11199: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11244: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11456: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11507: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11515: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11546: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11569: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11580: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11638: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11732: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11737: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11776: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11815: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11848: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11861: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 11999: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12102: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12117: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12146: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12172: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12252: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12282: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12286: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12301: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12385: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12404: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12452: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12463: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12486: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12524: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12597: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12620: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12622: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12632: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12802: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12855: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12913: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12915: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12941: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 12966: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13052: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13062: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13131: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13167: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13175: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13275: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13321: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13437: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13445: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13480: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13542: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13558: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13605: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13627: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13640: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13661: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13758: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13768: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13817: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13868: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13919: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13950: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 13992: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14063: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14074: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14081: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14142: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14163: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14193: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14251: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14286: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14309: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14322: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14330: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14377: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14388: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14513: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14607: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14611: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14643: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14659: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14661: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14696: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14702: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14703: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14724: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14742: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14836: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14862: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14867: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14880: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14889: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14955: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14968: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14995: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 14996: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15006: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15060: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15103: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15133: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15152: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15548: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15563: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15599: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15685: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15762: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15786: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15796: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15804: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15870: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15948: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 15962: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16052: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16127: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16145: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16162: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16200: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16212: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16231: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16240: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16409: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16451: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16505: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16586: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16594: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16602: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16612: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16720: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16750: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16833: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16838: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16912: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 16976: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17097: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17101: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17151: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17164: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17186: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17233: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17304: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17335: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17410: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17417: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17438: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17720: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17792: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17872: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17928: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17933: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 17970: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18063: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18080: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18085: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18140: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18168: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18203: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18213: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18262: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18264: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18432: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18455: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18476: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18483: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18494: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18514: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18517: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18521: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18575: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18597: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18609: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18722: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18730: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18740: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18758: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18773: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18835: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18846: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18863: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18917: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18921: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18936: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 18996: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19052: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19140: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19148: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19165: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19215: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19254: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19273: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19278: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19336: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19337: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19388: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19431: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19461: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19465: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19486: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19497: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19530: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19632: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19679: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19721: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19726: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19735: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19760: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19770: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19833: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19969: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 19984: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20004: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20113: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20135: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20165: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20167: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20223: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20314: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20367: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20535: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20569: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20605: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20667: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20683: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20714: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20774: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20784: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20788: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20796: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20801: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20840: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20850: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20941: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 20986: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21001: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21052: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21075: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21088: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21152: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21174: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21189: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21200: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21232: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21293: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21299: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21396: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21490: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21499: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21507: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21525: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21577: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21700: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21766: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21847: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21850: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21855: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21869: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21900: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 21970: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22060: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22142: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22239: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22273: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22329: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22456: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22459: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22548: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22706: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22707: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22804: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22848: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22849: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22872: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22910: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22911: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22964: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 22972: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23072: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23077: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23095: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23121: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23200: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23208: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23220: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23245: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23252: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23327: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23358: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23390: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23424: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23461: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23506: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23518: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23523: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23568: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23617: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23632: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23680: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23708: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23710: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23771: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23843: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23850: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23884: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23895: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23898: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23937: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23954: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23955: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23976: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23984: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 23991: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24019: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24069: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24105: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24159: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24169: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24179: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24244: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24275: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24382: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24391: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24399: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24481: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24557: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24639: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24687: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24739: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24793: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24880: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 24890: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25021: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25060: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25118: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25126: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25191: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25199: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25205: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25334: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25350: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25360: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25403: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25438: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25498: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25555: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25561: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25693: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25943: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 25960: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26016: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26096: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26119: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26197: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26206: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26207: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26251: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26311: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26320: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26340: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26353: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26504: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26528: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26540: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26603: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26626: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26678: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26722: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26723: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26764: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26806: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26809: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26870: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26877: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26882: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26944: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 26945: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27041: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27151: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27155: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27161: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27187: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27188: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27389: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27403: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27482: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27539: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27548: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27556: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27643: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27708: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27710: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27741: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27760: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27767: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27857: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27863: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 27937: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28014: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28017: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28117: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28167: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28209: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28237: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28262: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28327: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28330: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28386: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28398: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28408: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28434: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28462: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28622: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28628: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28771: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28851: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28872: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28947: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28968: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 28976: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29101: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29136: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29173: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29224: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29261: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29333: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29339: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29372: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29381: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29399: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29414: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29486: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29528: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29554: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29563: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29603: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29713: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29720: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29728: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29769: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29812: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29863: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29892: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29900: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29923: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29937: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 29948: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30000: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30113: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30217: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30269: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30350: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30368: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30386: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30405: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30422: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30445: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30447: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30530: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30717: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30773: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30852: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30885: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 30940: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31019: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31148: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31175: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31340: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31485: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31603: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31628: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31682: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31833: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31874: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 31969: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32157: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32264: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32410: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32459: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32499: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32546: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32628: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32749: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32795: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32796: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32854: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32885: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32912: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32918: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32919: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 32992: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33040: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33093: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33121: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33189: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33306: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33309: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33319: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33329: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33347: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33412: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33427: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33455: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33561: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33573: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33642: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33662: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33768: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 33997: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34095: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34116: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34207: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34217: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34222: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34223: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34230: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34252: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34274: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34279: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34309: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34448: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34510: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34539: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34584: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34591: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34803: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34874: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 34957: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35022: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35115: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35164: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35240: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35286: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35348: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35573: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35606: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35702: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35756: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35821: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35866: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35877: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35895: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35912: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 35963: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36039: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36042: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36056: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36093: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36139: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36204: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36239: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36282: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36412: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36414: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36460: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36502: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36526: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36660: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36661: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36731: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36736: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36785: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36806: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 36830: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37003: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37024: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37067: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37309: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37313: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37345: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37372: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37471: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37474: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37532: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37610: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37622: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37663: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37684: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37688: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37749: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37771: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37852: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37872: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37907: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 37988: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38044: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38083: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38115: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38146: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38167: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38189: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38229: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38246: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38270: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38278: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38298: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38322: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38487: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38549: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38572: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38624: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38628: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38660: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38673: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38690: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38721: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38741: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38751: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38803: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38857: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 38977: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39063: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39067: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39081: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39125: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39138: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39149: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39166: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39233: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39236: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39274: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39281: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39347: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39355: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39395: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39710: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39729: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39734: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39854: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 39917: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40159: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40203: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40214: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40231: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40270: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40289: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40481: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40483: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40548: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40576: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40744: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 40897: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41009: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41061: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41083: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41085: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41160: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41226: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41247: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41372: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41403: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41421: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41453: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41472: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41475: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41489: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41490: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41570: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41587: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41645: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41699: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41773: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41778: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41903: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 41904: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42033: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42049: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42095: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42096: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42097: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42122: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42286: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42299: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42310: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42322: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42334: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42335: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42404: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42446: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42509: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42573: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42614: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42663: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42703: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42716: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42794: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 42851: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43030: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43303: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43379: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43399: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43567: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43592: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43832: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43915: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43975: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 43978: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44114: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44142: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44194: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44222: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44320: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44507: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44531: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44537: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44538: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44587: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44767: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44820: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44842: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44905: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 44952: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45016: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45060: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45240: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45331: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45334: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45353: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45465: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45488: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45506: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45517: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45576: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45593: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45641: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45729: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45731: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45784: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45794: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+Record 45977: Rejected - Error on table VEHICLE_STG, column COLLISION_REF_NO.
+ORA-01722: invalid number
+
+
+MAXIMUM ERROR COUNT EXCEEDED - Above statistics reflect partial run.
+
+Table VEHICLE_STG:
+  44976 Rows successfully loaded.
+  1001 Rows not loaded due to data errors.
+  0 Rows not loaded because all WHEN clauses were failed.
+  0 Rows not loaded because all fields were null.
+
+
+Space allocated for bind array:                1048512 bytes(127 rows)
+Read   buffer bytes: 1048576
+
+Total logical records skipped:          1
+Total logical records read:         46026
+Total logical records rejected:      1001
+Total logical records discarded:        0
+
+Run began on Tue Dec 01 01:08:06 2026
+Run ended on Tue Dec 01 01:08:17 2026
+
+Elapsed time was:     00:00:10.22
+CPU time was:         00:00:01.39

@@ -1,0 +1,79 @@
+
+SQL*Loader: Release 19.0.0.0.0 - Production on Sun Nov 29 22:58:10 2026
+Version 19.3.0.0.0
+
+Copyright (c) 1982, 2019, Oracle and/or its affiliates.  All rights reserved.
+
+Control File:   D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\05_ORACLE_IMPLEMENTATION\03_data_import\load_casualty.ctl
+Data File:      D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\02_DATA\casualties.csv
+  Bad File:     D:\ROAD_TRAFFIC_ACCIDENT_ANALYSIS\05_ORACLE_IMPLEMENTATION\03_data_import\casualty.bad
+  Discard File:  none specified
+ 
+ (Allow all discards)
+
+Number to load: ALL
+Number to skip: 0
+Errors allowed: 50
+Bind array:     250 rows, maximum of 1048576 bytes
+Continuation:    none specified
+Path used:      Conventional
+
+Table CASUALTY_STG, loaded from every logical record.
+Insert option in effect for this table: APPEND
+TRAILING NULLCOLS option in effect
+
+   Column Name                  Position   Len  Term Encl Datatype
+------------------------------ ---------- ----- ---- ---- ---------------------
+COLLISION_INDEX                     FIRST    30   ,  O(") CHARACTER            
+    SQL string for column : "TRIM(:collision_index)"
+COLLISION_YEAR                       NEXT     *   ,  O(") CHARACTER            
+COLLISION_REF_NO                     NEXT    30   ,  O(") CHARACTER            
+    SQL string for column : "TRIM(:collision_ref_no)"
+VEHICLE_REFERENCE                    NEXT     *   ,  O(") CHARACTER            
+CASUALTY_REFERENCE                   NEXT     *   ,  O(") CHARACTER            
+CASUALTY_CLASS                       NEXT     *   ,  O(") CHARACTER            
+SEX_OF_CASUALTY                      NEXT     *   ,  O(") CHARACTER            
+AGE_OF_CASUALTY                      NEXT     *   ,  O(") CHARACTER            
+AGE_BAND_OF_CASUALTY                 NEXT     *   ,  O(") CHARACTER            
+CASUALTY_SEVERITY                    NEXT     *   ,  O(") CHARACTER            
+PEDESTRIAN_LOCATION                  NEXT     *   ,  O(") CHARACTER            
+PEDESTRIAN_MOVEMENT                  NEXT     *   ,  O(") CHARACTER            
+CAR_PASSENGER                        NEXT     *   ,  O(") CHARACTER            
+BUS_OR_COACH_PASSENGER               NEXT     *   ,  O(") CHARACTER            
+PEDESTRIAN_ROAD_MAINTENANCE_WORKER       NEXT     *   ,  O(") CHARACTER            
+CASUALTY_TYPE                        NEXT     *   ,  O(") CHARACTER            
+CASUALTY_IMD_DECILE                  NEXT     *   ,  O(") CHARACTER            
+LSOA_OF_CASUALTY                     NEXT    30   ,  O(") CHARACTER            
+    SQL string for column : "TRIM(:lsoa_of_casualty)"
+ENHANCED_CASUALTY_SEVERITY           NEXT     *   ,  O(") CHARACTER            
+CASUALTY_INJURY_BASED                NEXT     *   ,  O(") CHARACTER            
+CASUALTY_ADJUSTED_SEVERITY_SERIOUS       NEXT     *   ,  O(") CHARACTER            
+CASUALTY_ADJUSTED_SEVERITY_SLIGHT       NEXT     *   ,  O(") CHARACTER            
+CASUALTY_DISTANCE_BANDING            NEXT     *   ,  O(") CHARACTER            
+ESCOOTER_FLAG                        NEXT     *   ,  O(") CHARACTER            
+
+value used for ROWS parameter changed from 250 to 190
+Record 1: Rejected - Error on table CASUALTY_STG, column COLLISION_YEAR.
+ORA-01722: invalid number
+
+
+Table CASUALTY_STG:
+  127883 Rows successfully loaded.
+  1 Row not loaded due to data errors.
+  0 Rows not loaded because all WHEN clauses were failed.
+  0 Rows not loaded because all fields were null.
+
+
+Space allocated for bind array:                1047660 bytes(190 rows)
+Read   buffer bytes: 1048576
+
+Total logical records skipped:          0
+Total logical records read:        127884
+Total logical records rejected:         1
+Total logical records discarded:        0
+
+Run began on Sun Nov 29 22:58:10 2026
+Run ended on Sun Nov 29 22:58:18 2026
+
+Elapsed time was:     00:00:07.86
+CPU time was:         00:00:01.31
