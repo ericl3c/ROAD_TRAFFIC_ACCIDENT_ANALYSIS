@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, Segoe UI, sans-serif;
+  --color-ink: #14232b;
+  --color-road: #1b2f38;
+  --color-paper: #f2f4f1;
+  --color-sign: #e9a800;
+  --color-fatal: #b3261e;
+  --color-serious: #e9a800;
+  --color-slight: #3c8d6e;
+}
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
+:focus-visible { outline: 2px solid var(--color-sign); outline-offset: 2px; }
