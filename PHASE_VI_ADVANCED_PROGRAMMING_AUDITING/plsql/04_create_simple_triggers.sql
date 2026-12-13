@@ -1,0 +1,56 @@
+-- PHASE VI - STEP 4: SIMPLE TRIGGERS FOR VEHICLE AND CASUALTY
+-- Student: Shema Eric | ID: 20252SEN321 | Group: B
+-- Project: ROAD_TRAFFIC_ACCIDENT_ANALYSIS
+-- These are statement-level BEFORE triggers.
+
+CREATE OR REPLACE TRIGGER TRG_VEHICLE_DML_RULE
+BEFORE INSERT OR UPDATE OR DELETE ON VEHICLE
+DECLARE
+    V_OPERATION VARCHAR2(10);
+BEGIN
+    IF INSERTING THEN
+        V_OPERATION := 'INSERT';
+    ELSIF UPDATING THEN
+        V_OPERATION := 'UPDATE';
+    ELSE
+        V_OPERATION := 'DELETE';
+    END IF;
+
+    IF FN_IS_DML_FORBIDDEN(SYSDATE) = 1 THEN
+        PRC_WRITE_AUDIT('VEHICLE', V_OPERATION, 'DENIED',
+            'DML blocked by weekday/public-holiday rule');
+        RAISE_APPLICATION_ERROR(-20061,
+            'DML denied on VEHICLE: operations are not allowed today.');
+    ELSE
+        PRC_WRITE_AUDIT('VEHICLE', V_OPERATION, 'ALLOWED',
+            'Date rule permits this operation');
+    END IF;
+END;
+/
+
+CREATE OR REPLACE TRIGGER TRG_CASUALTY_DML_RULE
+BEFORE INSERT OR UPDATE OR DELETE ON CASUALTY
+DECLARE
+    V_OPERATION VARCHAR2(10);
+BEGIN
+    IF INSERTING THEN
+        V_OPERATION := 'INSERT';
+    ELSIF UPDATING THEN
+        V_OPERATION := 'UPDATE';
+    ELSE
+        V_OPERATION := 'DELETE';
+    END IF;
+
+    IF FN_IS_DML_FORBIDDEN(SYSDATE) = 1 THEN
+        PRC_WRITE_AUDIT('CASUALTY', V_OPERATION, 'DENIED',
+            'DML blocked by weekday/public-holiday rule');
+        RAISE_APPLICATION_ERROR(-20062,
+            'DML denied on CASUALTY: operations are not allowed today.');
+    ELSE
+        PRC_WRITE_AUDIT('CASUALTY', V_OPERATION, 'ALLOWED',
+            'Date rule permits this operation');
+    END IF;
+END;
+/
+SHOW ERRORS TRIGGER TRG_VEHICLE_DML_RULE;
+SHOW ERRORS TRIGGER TRG_CASUALTY_DML_RULE;

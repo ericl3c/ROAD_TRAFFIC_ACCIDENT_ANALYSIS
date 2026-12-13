@@ -1,0 +1,25 @@
+PHASE VI — SQL TRACE AND TKPROF INSTRUCTIONS
+
+1. Find the trace file location (as an authorized DBA):
+   SELECT VALUE
+   FROM V$DIAG_INFO
+   WHERE NAME = 'Default Trace File';
+
+   If access is denied, ask the DBA/lecturer to provide the trace file path.
+2. Run Transaction A (13_trace_transaction_a.sql) and note its trace file.
+3. Run Transaction B (14_trace_transaction_b.sql) and note its trace file.
+   Prefer separate sessions or copy/rename each trace file immediately.
+4. From Windows Command Prompt, run TKPROF (adjust paths):
+   tkprof "C:\path\transaction_a.trc" "C:\path\transaction_a.txt" sys=no
+   tkprof "C:\path\transaction_b.trc" "C:\path\transaction_b.txt" sys=no
+5. Compare:
+   - Parse count and CPU/elapsed time
+   - Execute count and CPU/elapsed time
+   - Fetch count and CPU/elapsed time
+   - Disk reads and buffer gets
+6. Save both TKPROF text reports in this trace folder.
+7. In the report, explain which query was more efficient and why.
+8. Do not invent metrics. Copy actual values from your TKPROF output.
+
+If TKPROF is not recognized, locate the Oracle Home bin folder and run tkprof.exe
+using its full path, or ask the DBA to configure PATH.
